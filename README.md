@@ -48,7 +48,7 @@ networking-for-devops-cloud/
 │
 ├── README.md
 │
-└── networking-roadmap.txt
+└── outline.txt
 ```
 
 ## Learning Approach
@@ -74,7 +74,7 @@ I will follow a practical, step-by-step learning approach:
 
 ## Progress Tracking
 
-Topics and learning progress are maintained in `networking-roadmap.txt`.
+Topics and learning progress are maintained in `outline.txt`.
 
 Each topic will be marked as completed after understanding the concept and performing practical exercises where applicable.
 
