@@ -1,0 +1,266 @@
+Networking Roadmap — DevOps + Cloud Engineering           (Beginner → Job Ready)
+
+
+Level 1: Networking Fundamentals
+প্রথমে Networking কীভাবে কাজ করে সেটা বুঝবে।
+- [ ] Network কী এবং কীভাবে কাজ করে
+- [ ] LAN, WAN, Internet, Intranet
+- [ ] Client-Server Architecture
+- [ ] IP Address কী
+- [ ] MAC Address কী
+- [ ] Public IP vs Private IP
+- [ ] Static IP vs Dynamic IP
+- [ ] IPv4 vs IPv6 (Basic)
+- [ ] Port কী
+- [ ] Important Ports
+
+গুরুত্বপূর্ণ Port:
+Service	    Port
+SSH	        22
+DNS	        53
+HTTP	    80
+HTTPS	    443
+SMTP	    25
+MySQL	    3306
+PostgreSQL	5432
+Redis	    6379
+
+
+
+Level 2: Networking Models
+- [ ] OSI Model (7 Layers)
+- [ ] প্রতিটি Layer-এর কাজ
+- [ ] TCP/IP Model (4 Layers)
+- [ ] OSI vs TCP/IP
+- [ ] Protocol কোন Layer-এ কাজ করে
+- [ ] Encapsulation & Decapsulation (Basic)
+বিশেষ গুরুত্ব দেবে:
+- Application Layer
+- Transport Layer
+- Internet Layer
+- Network Access Layer
+
+
+
+Level 3: IP Addressing & Subnetting
+Cloud Networking এবং VPC বোঝার জন্য এই Level গুরুত্বপূর্ণ।
+- [ ] IPv4 Address Structure
+- [ ] Network Address
+- [ ] Subnet Mask
+- [ ] CIDR Notation
+- [ ] Subnetting Basics
+- [ ] Network Address vs Host Address
+- [ ] Broadcast Address
+- [ ] Default Gateway
+
+Practice CIDR:
+10.0.0.0/8
+172.16.0.0/16
+192.168.1.0/24
+10.0.1.0/24
+10.0.2.0/24
+/24, /16, /20, /26 এগুলো ভালোভাবে বুঝবে। VPC ও Subnet তৈরির সময় কাজে লাগবে।
+
+
+
+Level 4: Core Networking Protocols     (Very Important)
+- [ ] TCP
+  - Three-Way Handshake
+  - Reliable Connection
+  - Retransmission
+  - Flow Control (Basic)
+- [ ] UDP
+  - Connectionless Communication
+  - TCP vs UDP
+- [ ] DNS
+  - Domain Resolution
+  - A Record
+  - AAAA Record
+  - CNAME
+  - MX
+  - TXT
+  - NS
+- [ ] DHCP (Basic)
+- [ ] ARP (Basic)
+- [ ] ICMP
+  - Ping
+  - Traceroute
+- [ ] NAT
+  - Source NAT
+  - Destination NAT (Basic)
+DNS, TCP, UDP এবং NAT বিশেষ গুরুত্ব দিয়ে শিখবে।
+
+
+
+Level 5: Linux Networking       (Very Important)
+
+Linux-এ হাতে-কলমে Practice করবে।
+Network Configuration
+- [ ] ip addr
+- [ ] ip link
+- [ ] ip route
+- [ ] hostname
+- [ ] hostname -I
+Network Troubleshooting
+- [ ] ping
+- [ ] traceroute
+- [ ] tracepath (Basic)
+- [ ] dig
+- [ ] nslookup
+- [ ] curl
+- [ ] wget
+- [ ] ss
+- [ ] netstat (Basic)
+- [ ] ip route
+DNS Configuration
+- [ ] /etc/resolv.conf
+- [ ] DNS Server Configuration (Basic)
+Network Troubleshooting Practice
+- [ ] Server-এ Internet কাজ করছে না কেন?
+- [ ] DNS Resolution Failure কীভাবে Troubleshoot করবে?
+- [ ] Port Open নাকি Closed কীভাবে Check করবে?
+- [ ] কোন Process কোন Port ব্যবহার করছে কীভাবে দেখবে?
+- [ ] Server-এর IP এবং Routing কীভাবে Check করবে?
+
+
+
+Level 6: HTTP / HTTPS       (Critical for DevOps)
+- [ ] HTTP কীভাবে কাজ করে
+- [ ] HTTP Request
+- [ ] HTTP Response
+- [ ] Request Headers
+- [ ] Response Headers
+- [ ] HTTP Methods
+  - GET
+  - POST
+  - PUT
+  - PATCH
+  - DELETE
+- [ ] HTTP vs HTTPS
+- [ ] SSL vs TLS
+- [ ] TLS Handshake (Basic)
+- [ ] SSL/TLS Certificate
+- [ ] Certificate Expiration
+- [ ] HTTP Status Codes
+
+গুরুত্বপূর্ণ Status Codes:
+Code Meaning
+200	OK
+201	Created
+301	Permanent Redirect
+302	Temporary Redirect
+400	Bad Request
+401	Unauthorized
+403	Forbidden
+404	Not Found
+429	Too Many Requests
+500	Internal Server Error
+502	Bad Gateway
+503	Service Unavailable
+504	Gateway Timeout
+
+
+
+Level 7: Reverse Proxy & Load Balancing
+- [ ] Proxy কী
+- [ ] Forward Proxy vs Reverse Proxy
+- [ ] Reverse Proxy কীভাবে কাজ করে
+- [ ] Nginx as Reverse Proxy
+- [ ] Backend Server Communication
+- [ ] Load Balancer কী
+- [ ] Layer 4 vs Layer 7 Load Balancing (Basic)
+- [ ] Round Robin
+- [ ] Least Connections
+- [ ] Health Checks (Basic)
+
+Practical:
+Nginx দিয়ে একটি Reverse Proxy তৈরি করবে।  
+https://chatgpt.com/s/i_6b232e0b75a88191a9aa953c09c11c41
+
+
+
+Level 8: Cloud Networking (AWS)
+Mandatory for Cloud Engineering
+- [ ] VPC
+- [ ] VPC CIDR Block
+- [ ] Subnet
+- [ ] Public Subnet
+- [ ] Private Subnet
+- [ ] Internet Gateway (IGW)
+- [ ] NAT Gateway
+- [ ] Route Table
+- [ ] Security Groups
+- [ ] Network ACL (NACL)
+- [ ] Security Group vs NACL
+- [ ] Elastic IP
+- [ ] Inbound Rules
+- [ ] Outbound Rules
+
+Practical:
+একটি AWS VPC তৈরি করে নিচের Architecture বুঝবে।
+https://chatgpt.com/s/i_6b232eae05a08191a8dd047baa86d1b8
+
+
+
+Level 9: Docker Networking
+- [ ] Docker Bridge Network
+- [ ] Host Network
+- [ ] Overlay Network (Concept)
+- [ ] Docker Container IP
+- [ ] Container DNS
+- [ ] Port Mapping
+- [ ] Container-to-Container Communication
+- [ ] Docker Network Create / Inspect / Connect
+- [ ] Service Discovery (Basic)
+
+Practical Commands:
+docker network ls
+docker network create my-network
+docker network inspect my-network
+docker network connect my-network container1
+docker run -p 80:80 nginx
+
+
+
+Level 10: Kubernetes Networking
+- [ ] Pod Networking
+- [ ] Pod-to-Pod Communication
+- [ ] Kubernetes Service
+- [ ] ClusterIP
+- [ ] NodePort
+- [ ] LoadBalancer
+- [ ] Ingress
+- [ ] Service Discovery
+- [ ] CoreDNS (Basic)
+- [ ] Network Policy (Basic)
+
+https://chatgpt.com/s/i_6b232f304928819187d5febfa15bb966
+
+
+
+Level 11: Networking Security & Production Basics
+- [ ] Firewall Basics
+- [ ] Linux UFW
+- [ ] iptables (Basic Concept)
+- [ ] SSH Authentication
+- [ ] SSH Public Key vs Private Key
+- [ ] SSH Port 22
+- [ ] VPN (Basic Concept)
+- [ ] Bastion Host
+- [ ] CDN Basics
+- [ ] Cloudflare Basics
+- [ ] Caching Layer (Basic)
+- [ ] WebSocket (Basic)
+- [ ] High Availability (Basic)
+- [ ] Failover (Basic)
+- [ ] Blue-Green Deployment (Networking Perspective)
+- [ ] Canary Deployment (Networking Perspective)
+- [ ] MTU (Basic)
+- [ ] tcpdump (Basic)
+
+
+
+একটা গুরুত্বপূর্ণ কথা: 
+Networking শেখার জন্য এখনই AWS account খোলার প্রয়োজন নেই। 
+প্রথম ৭টি Level WSL/Linux এবং নিজের কম্পিউটারে শেখা যাবে। 
+AWS Networking-এর সময় AWS Free Tier-এর সুবিধা ও সম্ভাব্য চার্জ যাচাই করে Hands-on করবে।
